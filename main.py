@@ -5,10 +5,9 @@ from pathlib import Path
 OUTPUT = Path("/output/entry.txt")
 
 RECIPE = (
-    "Whisk 1 tbsp tahini, 2 tbsp miso, 1 tbsp soy, 1 tsp sesame oil, "
-    "ginger into 400ml simmering water for tonkotsu body; add 120g "
-    "noodles boiled 2m separately, a 6½-minute egg, spring onion, "
-    "chili oil."
+    "Whisk 2 tbsp white miso, 1 tbsp soy and 1 tsp ginger into 450ml "
+    "hot chicken stock; add 120g curly noodles boiled 3 min separately, "
+    "a 6½-minute egg, scallion and 80g corn charred in 15g brown butter."
 )
 
 
